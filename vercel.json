@@ -79,7 +79,7 @@
     },
     {
       "source": "/products/vto010-tokens-tickets/",
-      "destination": "/products/prize-merchandisers/vto010-tokens-tickets/",
+      "destination": "/products/redemption-ticket-games/vto010-tokens-tickets/",
       "statusCode": 301
     },
     {
@@ -289,7 +289,7 @@
     },
     {
       "source": "/products/vtsa010-2-player-magic-hockey/",
-      "destination": "/products/sports-skill-games/vtsa010-2-player-magic-hockey/",
+      "destination": "/products/sports-skill-games/vtsa111-2-player-magic-hockey/",
       "statusCode": 301
     },
     {
@@ -299,7 +299,7 @@
     },
     {
       "source": "/products/vtsa011-2-player-power-hockey/",
-      "destination": "/products/sports-skill-games/vtsa011-2-player-power-hockey/",
+      "destination": "/products/sports-skill-games/vtsa112-2-player-power-hockey/",
       "statusCode": 301
     },
     {
@@ -309,7 +309,7 @@
     },
     {
       "source": "/products/vtsa012-2-player-power-air-hockey/",
-      "destination": "/products/sports-skill-games/vtsa012-2-player-power-air-hockey/",
+      "destination": "/products/sports-skill-games/vtsa113-2-player-power-air-hockey/",
       "statusCode": 301
     },
     {
@@ -319,7 +319,7 @@
     },
     {
       "source": "/products/vtsa013-2-player-air-hockey/",
-      "destination": "/products/sports-skill-games/vtsa013-2-player-air-hockey/",
+      "destination": "/products/sports-skill-games/vtsa114-2-player-air-hockey/",
       "statusCode": 301
     },
     {
@@ -329,7 +329,7 @@
     },
     {
       "source": "/products/vtsa014-4-player-air-hockey/",
-      "destination": "/products/sports-skill-games/vtsa014-4-player-air-hockey/",
+      "destination": "/products/sports-skill-games/vtsa115-4-player-air-hockey/",
       "statusCode": 301
     },
     {
@@ -339,7 +339,7 @@
     },
     {
       "source": "/products/vtsa015-2-player-power-air-hockey/",
-      "destination": "/products/sports-skill-games/vtsa015-2-player-power-air-hockey/",
+      "destination": "/products/sports-skill-games/vtsa116-2-player-power-air-hockey/",
       "statusCode": 301
     },
     {
@@ -349,7 +349,7 @@
     },
     {
       "source": "/products/vtsa016-2-player-curved-hockey/",
-      "destination": "/products/sports-skill-games/vtsa016-2-player-curved-hockey/",
+      "destination": "/products/sports-skill-games/vtsa117-2-player-curved-hockey/",
       "statusCode": 301
     },
     {
@@ -359,7 +359,7 @@
     },
     {
       "source": "/products/vtsa017-4-player-magic-hockey/",
-      "destination": "/products/sports-skill-games/vtsa017-4-player-magic-hockey/",
+      "destination": "/products/sports-skill-games/vtsa118-4-player-magic-hockey/",
       "statusCode": 301
     },
     {
@@ -374,12 +374,12 @@
     },
     {
       "source": "/products/vtsa018-super-star-hockey/",
-      "destination": "/products/sports-skill-games/vtsa018-super-star-hockey/",
+      "destination": "/products/sports-skill-games/vtsa119-super-star-hockey/",
       "statusCode": 301
     },
     {
       "source": "/products/vtsa019-curved-star-hockey/",
-      "destination": "/products/sports-skill-games/vtsa019-curved-star-hockey/",
+      "destination": "/products/sports-skill-games/vtsa120-curved-star-hockey/",
       "statusCode": 301
     },
     {
@@ -394,7 +394,7 @@
     },
     {
       "source": "/products/vtsa020-power-battle-blue-2p/",
-      "destination": "/products/sports-skill-games/vtsa020-power-battle-blue-2p/",
+      "destination": "/products/sports-skill-games/vtsa121-power-battle-blue-2p/",
       "statusCode": 301
     },
     {
@@ -404,7 +404,7 @@
     },
     {
       "source": "/products/vtsa021-power-battle-blue-4p/",
-      "destination": "/products/redemption-ticket-games/vtsa021-power-battle-blue-4p/",
+      "destination": "/products/sports-skill-games/vtsa122-power-battle-blue-4p/",
       "statusCode": 301
     },
     {
@@ -1009,7 +1009,7 @@
     },
     {
       "source": "/products/vttr082-47-dance-super-station/",
-      "destination": "/products/redemption-ticket-games/vttr082-47-dance-super-station/",
+      "destination": "/products/redemption-ticket-games/vttr088-47-dance-super-station/",
       "statusCode": 301
     },
     {
@@ -1019,7 +1019,7 @@
     },
     {
       "source": "/products/vttr083-55-dance-super-station/",
-      "destination": "/products/redemption-ticket-games/vttr083-55-dance-super-station/",
+      "destination": "/products/redemption-ticket-games/vttr089-55-dance-super-station/",
       "statusCode": 301
     },
     {
@@ -1029,22 +1029,22 @@
     },
     {
       "source": "/products/vttr084-magic-master/",
-      "destination": "/products/prize-merchandisers/vttr084-magic-master/",
+      "destination": "/products/redemption-ticket-games/vttr084-magic-master/",
       "statusCode": 301
     },
     {
       "source": "/products/vttr085-coin-pusher-1p/",
-      "destination": "/products/prize-merchandisers/vttr085-coin-pusher-1p/",
+      "destination": "/products/redemption-ticket-games/vttr085-coin-pusher-1p/",
       "statusCode": 301
     },
     {
       "source": "/products/vttr085-super-train/",
-      "destination": "/products/prize-merchandisers/vttr085-super-train/",
+      "destination": "/products/redemption-ticket-games/vttr085-super-train/",
       "statusCode": 301
     },
     {
       "source": "/products/vttr086-happy-castle/",
-      "destination": "/products/prize-merchandisers/vttr086-happy-castle/",
+      "destination": "/products/redemption-ticket-games/vttr086-happy-castle/",
       "statusCode": 301
     },
     {
@@ -1066,15 +1066,91 @@
     },
     {
       "source": "/products/arcade-video-games/vttr082-47-dance-super-station/",
-      "destination": "/products/redemption-ticket-games/vttr082-47-dance-super-station/"
+      "destination": "/products/redemption-ticket-games/vttr088-47-dance-super-station/"
     },
     {
       "source": "/products/arcade-video-games/vttr083-55-dance-super-station/",
-      "destination": "/products/redemption-ticket-games/vttr083-55-dance-super-station/"
+      "destination": "/products/redemption-ticket-games/vttr089-55-dance-super-station/"
     },
     {
       "source": "/products/claw-crane-machines/vttr083-fishing-wheel/",
       "destination": "/products/redemption-ticket-games/vttr083-fishing-wheel/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa010-2-player-magic-hockey/",
+      "destination": "/products/sports-skill-games/vtsa111-2-player-magic-hockey/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa011-2-player-power-hockey/",
+      "destination": "/products/sports-skill-games/vtsa112-2-player-power-hockey/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa012-2-player-power-air-hockey/",
+      "destination": "/products/sports-skill-games/vtsa113-2-player-power-air-hockey/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa013-2-player-air-hockey/",
+      "destination": "/products/sports-skill-games/vtsa114-2-player-air-hockey/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa014-4-player-air-hockey/",
+      "destination": "/products/sports-skill-games/vtsa115-4-player-air-hockey/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa015-2-player-power-air-hockey/",
+      "destination": "/products/sports-skill-games/vtsa116-2-player-power-air-hockey/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa016-2-player-curved-hockey/",
+      "destination": "/products/sports-skill-games/vtsa117-2-player-curved-hockey/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa017-4-player-magic-hockey/",
+      "destination": "/products/sports-skill-games/vtsa118-4-player-magic-hockey/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa018-super-star-hockey/",
+      "destination": "/products/sports-skill-games/vtsa119-super-star-hockey/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa019-curved-star-hockey/",
+      "destination": "/products/sports-skill-games/vtsa120-curved-star-hockey/"
+    },
+    {
+      "source": "/products/sports-skill-games/vtsa020-power-battle-blue-2p/",
+      "destination": "/products/sports-skill-games/vtsa121-power-battle-blue-2p/"
+    },
+    {
+      "source": "/products/redemption-ticket-games/vtsa021-power-battle-blue-4p/",
+      "destination": "/products/sports-skill-games/vtsa122-power-battle-blue-4p/"
+    },
+    {
+      "source": "/products/redemption-ticket-games/vttr082-47-dance-super-station/",
+      "destination": "/products/redemption-ticket-games/vttr088-47-dance-super-station/"
+    },
+    {
+      "source": "/products/redemption-ticket-games/vttr083-55-dance-super-station/",
+      "destination": "/products/redemption-ticket-games/vttr089-55-dance-super-station/"
+    },
+    {
+      "source": "/products/prize-merchandisers/vto010-tokens-tickets/",
+      "destination": "/products/redemption-ticket-games/vto010-tokens-tickets/"
+    },
+    {
+      "source": "/products/prize-merchandisers/vttr084-magic-master/",
+      "destination": "/products/redemption-ticket-games/vttr084-magic-master/"
+    },
+    {
+      "source": "/products/prize-merchandisers/vttr085-coin-pusher-1p/",
+      "destination": "/products/redemption-ticket-games/vttr085-coin-pusher-1p/"
+    },
+    {
+      "source": "/products/prize-merchandisers/vttr085-super-train/",
+      "destination": "/products/redemption-ticket-games/vttr085-super-train/"
+    },
+    {
+      "source": "/products/prize-merchandisers/vttr086-happy-castle/",
+      "destination": "/products/redemption-ticket-games/vttr086-happy-castle/"
     }
   ]
 }

@@ -725,6 +725,66 @@ repr(raw.decode('utf-8'))
 3. **重新提交 sitemap / 请求索引** —— Bing `site:` 查询命中 0 个 URL，
    Google 缓存的仍是 11-08 之前的旧 title
 
+
+### 3.5.8 批量改号 / 分类归档 / X 盘换图（2026-12-01）
+
+**触发**：用户一次性下达 5 类指令（改号、删图、换图、改分类、读 X 盘上传图片）。
+
+#### 3.5.8.1 本次规模
+
+| 类别 | 数量 | 说明 |
+|---|---|---|
+| 改号（VTSA） | 12 | VTSA010-021 → **VTSA111-122** |
+| 改号（VTTR） | 2 | Dance Super Station → **VTTR088 / VTTR089** |
+| 换 X 盘图片 | 12 | `VEETOPAMUSEMNT.COM\Air Hockey\`（文件名即新编号）|
+| 分类归档 | 5 | VTO010 / VTTR084 / VTTR085×2 / VTTR086 → redemption |
+| 新增 301 重定向 | 19 | 扁平 URL + 旧分层 URL 各一条 |
+
+**X 盘命名规律（用户已在用）**：`VEETOPAMUSEMNT.COM\<品类英文名>\<新型号> (n).png`
+—— 文件名直接是新编号，序号 (n) 决定图片顺序。
+本次 Air Hockey 目录 25 个条目 → 覆盖 VTSA111(4张) ~ VTSA122(1张)。
+
+#### 3.5.8.2 改号的 5 处联动（见 3.5.7 补充）
+
+改号 **同时伴随换图 + 改分类** 时，顺序必须是：
+```
+① 删旧图（按旧 slug 的文件名）
+② 写新图（按新 slug 的文件名）
+③ 改 JSON 内容（slug / model / headline / description / specs.Model / category）
+④ 改 JSON 文件名
+⑤ vercel.json 重定向
+⑥ .content-dates.json 清旧键
+```
+
+#### 3.5.8.3 ⚠️ 踩到的坑：重定向 destination 写成 "None"
+
+**症状**：vercel.json 里出现 `/products/None/vtsa111-.../`。
+
+**原因**：脚本用 `new_cat` 表示"分类不变"，初版写成 `None`，
+生成重定向时直接把它当分类名拼进 destination。
+
+**修法**：`git checkout -- vercel.json` 恢复到改动前，
+再用**显式的旧分类 → 新分类映射表**重做，不要用 None 占位。
+
+**教训**：凡是要拼 URL 的字段，**不能拿"未修改"当占位值** ——
+要么用真实分类名，要么在生成前显式解析。
+
+#### 3.5.8.4 校验要点
+
+- 重定向 destination 指向的页面必须真实存在
+  （构建后 `out/products/<dest>/index.html` 要有）
+- 站内不能有指向旧品类路径的残留内链
+- sitemap 必须含新 URL、旧 URL 已移除
+- 品类产品数是**动态计算**（`data-track-product` 计数），
+  改分类后无需改文案，但**要确认 vercel.json 的重定向已就位**
+
+#### 3.5.8.5 本次遗留
+
+- **VTTR087 在产品库中不存在**（只有 084/085/086），
+  用户指令里的"VTTR087"按笔误处理，未动。
+- 仍有 6 个型号重复（VTKR108 / VTPG034 / VTTR036 / VTTR078 / VTTR081 / VTTR085），
+  其中 VTTR036 有 3 个产品共用一个型号。
+
 ## 4. 工作副本 vs Accio Work 目录（重要）
 
 Accio Work 的工作目录在：
