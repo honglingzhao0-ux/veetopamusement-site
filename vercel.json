@@ -999,7 +999,7 @@
     },
     {
       "source": "/products/vttr081-55-dance-central/",
-      "destination": "/products/arcade-video-games/vttr081-55-dance-central/",
+      "destination": "/products/redemption-ticket-games/vttr081-55-dance-central/",
       "statusCode": 301
     },
     {
@@ -1009,7 +1009,7 @@
     },
     {
       "source": "/products/vttr082-47-dance-super-station/",
-      "destination": "/products/arcade-video-games/vttr082-47-dance-super-station/",
+      "destination": "/products/redemption-ticket-games/vttr082-47-dance-super-station/",
       "statusCode": 301
     },
     {
@@ -1019,12 +1019,12 @@
     },
     {
       "source": "/products/vttr083-55-dance-super-station/",
-      "destination": "/products/arcade-video-games/vttr083-55-dance-super-station/",
+      "destination": "/products/redemption-ticket-games/vttr083-55-dance-super-station/",
       "statusCode": 301
     },
     {
       "source": "/products/vttr083-fishing-wheel/",
-      "destination": "/products/claw-crane-machines/vttr083-fishing-wheel/",
+      "destination": "/products/redemption-ticket-games/vttr083-fishing-wheel/",
       "statusCode": 301
     },
     {
@@ -1059,6 +1059,22 @@
     {
       "source": "/products/arcade-video-games/vtra021-tekken-7/",
       "destination": "/products/arcade-video-games/vtra023-tekken-7/"
+    },
+    {
+      "source": "/products/arcade-video-games/vttr081-55-dance-central/",
+      "destination": "/products/redemption-ticket-games/vttr081-55-dance-central/"
+    },
+    {
+      "source": "/products/arcade-video-games/vttr082-47-dance-super-station/",
+      "destination": "/products/redemption-ticket-games/vttr082-47-dance-super-station/"
+    },
+    {
+      "source": "/products/arcade-video-games/vttr083-55-dance-super-station/",
+      "destination": "/products/redemption-ticket-games/vttr083-55-dance-super-station/"
+    },
+    {
+      "source": "/products/claw-crane-machines/vttr083-fishing-wheel/",
+      "destination": "/products/redemption-ticket-games/vttr083-fishing-wheel/"
     }
   ]
 }
