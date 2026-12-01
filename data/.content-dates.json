@@ -56,10 +56,8 @@
   "data/products/vtsa039-outrun-twin-32.json:c728cbc70a207d2c": "2026-09-20T00:00:00.000Z",
   "data/products/vtsa027-pirate-treasure-motion.json:433a5476da3c5a82": "2026-09-20T00:00:00.000Z",
   "data/products/vtsa030-razing-store.json:7f07694ba2732cd7": "2026-09-20T00:00:00.000Z",
-  "data/products/vtra021-street-fighter-4-55.json:a7efd2b2ca4c820b": "2026-09-20T00:00:00.000Z",
   "data/products/vtsa010-super-bike-iii.json:e6ee107f9741719c": "2026-09-20T00:00:00.000Z",
   "data/products/vtsa042-super-motor-iii.json:5c1a08721d48cada": "2026-09-20T00:00:00.000Z",
-  "data/products/vtra021-tekken-7.json:05e6e8dc12b7d8fb": "2026-09-20T00:00:00.000Z",
   "data/products/vtsa028-terminator-4.json:9f59e6896c2d00e1": "2026-09-20T00:00:00.000Z",
   "data/products/vtsa047-transformer-55-shooting.json:3c12c9ce136385e7": "2026-09-20T00:00:00.000Z",
   "data/products/vtsa052-transformer-luxury.json:ae89ef76780bf922": "2026-09-20T00:00:00.000Z",
@@ -265,7 +263,6 @@
   "data/products/vtsa030-razing-store.json:d8b950bd451e22b5": "2026-10-22T05:25:53.162Z",
   "data/products/vtsa010-super-bike-iii.json:7e4b53120842d3cc": "2026-10-22T05:25:53.162Z",
   "data/products/vtsa042-super-motor-iii.json:7db5b7a686572f19": "2026-10-22T05:25:53.162Z",
-  "data/products/vtra021-tekken-7.json:fd44f2d8ee9a123d": "2026-10-22T05:25:53.162Z",
   "data/products/vtsa028-terminator-4.json:44d9533a46f53a71": "2026-10-22T05:25:53.162Z",
   "data/products/vtsa047-transformer-55-shooting.json:5074ce1e8b5c704a": "2026-10-22T05:25:53.162Z",
   "data/products/vtsa025-walking-dead.json:cdc284822af039a9": "2026-10-22T05:25:53.162Z",
@@ -417,5 +414,7 @@
   "data/products/vtsp007-boxing-ib.json:2deabfd153035b2b": "2026-11-23T07:39:27.153Z",
   "data/products/vtsp008-boxing-ii.json:b20269535564b904": "2026-11-23T07:39:27.153Z",
   "data/products/vtsp009a-punching-kicking-iia.json:53e7aa5c1c66171f": "2026-11-23T07:39:27.153Z",
-  "data/products/vtsp009b-punching-kicking-iib.json:08052313a58259c0": "2026-11-23T07:39:27.153Z"
+  "data/products/vtsp009b-punching-kicking-iib.json:08052313a58259c0": "2026-11-23T07:39:27.153Z",
+  "data/products/vtra022-street-fighter-4-55.json:248edb41301fd1cf": "2026-12-01T04:04:19.345Z",
+  "data/products/vtra023-tekken-7.json:82a64e2e51c92d82": "2026-12-01T04:04:19.345Z"
 }

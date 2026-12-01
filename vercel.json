@@ -279,12 +279,12 @@
     },
     {
       "source": "/products/vtra021-street-fighter-4-55/",
-      "destination": "/products/arcade-video-games/vtra021-street-fighter-4-55/",
+      "destination": "/products/arcade-video-games/vtra022-street-fighter-4-55/",
       "statusCode": 301
     },
     {
       "source": "/products/vtra021-tekken-7/",
-      "destination": "/products/arcade-video-games/vtra021-tekken-7/",
+      "destination": "/products/arcade-video-games/vtra023-tekken-7/",
       "statusCode": 301
     },
     {
@@ -1051,6 +1051,14 @@
       "source": "/products/vttr33-crazy-fish-bow/",
       "destination": "/products/redemption-ticket-games/vttr33-crazy-fish-bow/",
       "statusCode": 301
+    },
+    {
+      "source": "/products/arcade-video-games/vtra021-street-fighter-4-55/",
+      "destination": "/products/arcade-video-games/vtra022-street-fighter-4-55/"
+    },
+    {
+      "source": "/products/arcade-video-games/vtra021-tekken-7/",
+      "destination": "/products/arcade-video-games/vtra023-tekken-7/"
     }
   ]
 }
